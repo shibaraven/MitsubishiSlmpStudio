@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SlmpStudio.App/SlmpStudio.App.csproj" />
+    <Project Path="src/MitsubishiSlmp/MitsubishiSlmp.csproj" />
+  </Folder>
+</Solution>

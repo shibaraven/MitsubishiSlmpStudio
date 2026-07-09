@@ -1,0 +1,40 @@
+# Build outputs
+bin/
+obj/
+artifacts/
+TestResults/
+packages/
+
+# Visual Studio / IDE
+.vs/
+.vs_backup_*/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Runtime generated data
+runtime-data/
+**/runtime-data/
+*.jsonl
+*.log
+
+# Certificates / private keys
+*.pfx
+*.p12
+*.der
+*.pem
+*.key
+*.crt
+
+# Local project/runtime secrets
+*.local.json
+*.local.slmpproj
+runtime.slmpproj
+
+# OS / temp
+Thumbs.db
+Desktop.ini
+.DS_Store
+tmp/
+temp/
